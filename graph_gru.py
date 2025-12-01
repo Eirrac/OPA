@@ -1,13 +1,18 @@
 from encoder import *
 import cv2
-import functools
+# import functools
 # from skillhack_wrapper import CAT_TO_EXPL
 import omegaconf as oc
-import gym
+# import gym
 import torchvision
-import dgl
+# import dgl
 import copy
 from stable_baselines3.common import logger as L
+
+# from einops.layers.torch import Rearrange
+import einops
+from tianshou.data import Batch, ReplayBuffer, to_numpy, to_torch, to_torch_as
+# from stable_baselines3.common import logger as L
 
 def traverseBatch(b, fn):
     for k,v in b.items():

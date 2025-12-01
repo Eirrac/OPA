@@ -1,22 +1,22 @@
 # from dis import Instruction
 import numpy as np
 import gym
-import torch
+# import torch
 import os
-import matplotlib.image as mpimg
+# import matplotlib.image as mpimg
 from PIL import Image
 import functools
 import matplotlib
 # import dgl
 import omegaconf as oc
 matplotlib.use('AGG')
-import matplotlib.pyplot as plt
+# import matplotlib.pyplot as plt
 import random
 import gym
-from tianshou.data import Batch, ReplayBuffer, to_numpy, to_torch_as
-import einops
-from sklearn.decomposition import PCA
-from sklearn.cluster import KMeans  #, AffinityPropagation
+# from tianshou.data import Batch, ReplayBuffer, to_numpy, to_torch_as
+# import einops
+# from sklearn.decomposition import PCA
+# from sklearn.cluster import KMeans  #, AffinityPropagation
 
 def move_away(check_bound, fire_range, ex, ey, ax, ay):
   probs_map = {}

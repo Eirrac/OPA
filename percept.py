@@ -1,20 +1,25 @@
-import collections
-import torchvision
-import time
+# import collections
+# import torchvision
+# import time
 import torch
 from encoder import *
-import functools
-import dgl
-import copy
-import matplotlib.pyplot as plt
+# import functools
+# import dgl
+# import copy
+# import matplotlib.pyplot as plt
 from stable_baselines3.common import logger as L
 from sklearn.svm import LinearSVC
 import umap
-from sklearn.pipeline import Pipeline
+# from sklearn.pipeline import Pipeline
 from sklearn.decomposition import PCA
-from umap.parametric_umap import load_ParametricUMAP
+# from umap.parametric_umap import load_ParametricUMAP
 import joblib
 import os
+
+# from einops.layers.torch import Rearrange
+import einops
+from tianshou.data import Batch, ReplayBuffer, to_numpy, to_torch, to_torch_as
+# from stable_baselines3.common import logger as L
 
 class PerceptionV2(nn.Module):
   def __init__(self, cfg, use_svm=True, use_pca=True, large_ae=False):
